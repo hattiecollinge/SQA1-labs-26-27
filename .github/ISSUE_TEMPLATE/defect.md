@@ -1,4 +1,3 @@
-markdown
 ---
 name: Defect report
 about: Report a defect found during inspection or testing
