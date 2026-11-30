@@ -1,5 +1,4 @@
-
-```markdown
+markdown
 ---
 name: Defect report
 about: Report a defect found during inspection or testing
@@ -22,4 +21,3 @@ labels: defect
 **Requirement affected:**
 
 **Evidence** (screenshot, failing test, log):
-```
